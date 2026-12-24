@@ -1,0 +1,11 @@
+sentence 0.7 0.884 with everyday list 0.8865
+sentence 0.8 0.8848 with everyday list 0.8868
+word 0.1 {'exact': 0.4403, 'in_top5': 0.7913, 'letter_errors': 0.1603, 'n': 3000}
+word 0.2 {'exact': 0.4673, 'in_top5': 0.8077, 'letter_errors': 0.1546, 'n': 3000}
+word 0.3 {'exact': 0.4913, 'in_top5': 0.8133, 'letter_errors': 0.1495, 'n': 3000}
+word 0.45 {'exact': 0.5187, 'in_top5': 0.8167, 'letter_errors': 0.1429, 'n': 3000}
+word 0.6 {'exact': 0.5317, 'in_top5': 0.817, 'letter_errors': 0.1392, 'n': 3000}
+word 0.8 {'exact': 0.54, 'in_top5': 0.8163, 'letter_errors': 0.139, 'n': 3000}
+word 1.0 {'exact': 0.5467, 'in_top5': 0.8167, 'letter_errors': 0.1389, 'n': 3000}
+word 1.3 {'exact': 0.539, 'in_top5': 0.8163, 'letter_errors': 0.1428, 'n': 3000}
+word 1.6 {'exact': 0.5333, 'in_top5': 0.8167, 'letter_errors': 0.1453, 'n': 3000}

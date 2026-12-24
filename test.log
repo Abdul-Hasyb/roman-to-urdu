@@ -1,0 +1,50 @@
+{
+ "words": {
+  "rules": {
+   "exact": 0.1794,
+   "in_top5": 0.1794,
+   "letter_errors": 0.3216,
+   "n": 10327
+  },
+  "letters_only": {
+   "exact": 0.374,
+   "in_top5": 0.7424,
+   "letter_errors": 0.1946,
+   "n": 10327
+  },
+  "letters_and_word_counts": {
+   "exact": 0.5026,
+   "in_top5": 0.7851,
+   "letter_errors": 0.1661,
+   "n": 10327
+  },
+  "same_scoring_as_nuqta_nano": {
+   "exact": 0.3547,
+   "in_top5": 0.6964,
+   "letter_errors": 0.2022,
+   "n": 10327
+  }
+ },
+ "sentences": {
+  "rules": {
+   "exact": 0.3091,
+   "n": 55002
+  },
+  "letters_only": {
+   "exact": 0.6768,
+   "n": 55002
+  },
+  "letters_and_word_counts": {
+   "exact": 0.8588,
+   "n": 55002
+  },
+  "letters_and_sentence": {
+   "exact": 0.8779,
+   "n": 55002
+  },
+  "with_everyday_list": {
+   "exact": 0.8801,
+   "n": 55002
+  }
+ }
+}
