@@ -6,6 +6,8 @@ Type Urdu the way you text it, in English letters, and get real Urdu script. It 
 aap kaise hain? kal raat ko barish hui thi   →   آپ کیسے ہیں؟ کل رات کو بارش ہوئی تھی
 ```
 
+**Live demo:** https://abdul-hasyb.github.io/ai-portfolio/roman-to-urdu/
+
 **How it was built, step by step:** [docs/HOW-IT-WAS-BUILT.md](docs/HOW-IT-WAS-BUILT.md)
 
 ## How well it works
